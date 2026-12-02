@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SBIT Attend</string>
+    <string name="sbit_portal_url">https://sbit-smart-attendance.ai.studio</string>
+</resources>
